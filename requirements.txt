@@ -1,0 +1,8 @@
+python-telegram-bot[job-queue]
+google-genai
+yfinance
+pandas
+feedparser
+pydantic
+python-dotenv
+requests
